@@ -1,0 +1,16 @@
+body{
+background: rgb(147, 220, 248);
+}
+
+div{
+flex: auto;
+align-content:center;
+
+}
+
+img{
+    width: 40vw;
+    height: 30vw;
+
+
+}
